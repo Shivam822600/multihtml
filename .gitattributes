@@ -1,0 +1,2 @@
+# Keep fingerprinted asset bytes identical across platforms.
+assets/pdf-lib.*.js -text
