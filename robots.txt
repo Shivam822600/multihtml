@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+# Generate sitemap and canonical URLs after choosing the deployment URL (see README).
